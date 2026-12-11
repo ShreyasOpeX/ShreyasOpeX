@@ -39,43 +39,37 @@ $ cat about.txt
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,java,js,py" alt="C, Java, JavaScript, Python" />
+<p align="center"><img src="assets/skills/languages.svg" alt="Java, C, Python, JavaScript, TypeScript, SQL" /></p>
 
 **Backend & APIs**
 
-<!-- Spring Boot / JVM backend badges and icons -->
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud" />
-  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Data JPA" />
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Security" />
-</p>
+<p align="center"><img src="assets/skills/backend-apis.svg" alt="Spring Boot, Spring Cloud, Spring Security, Spring Data JPA, Spring JDBC, Hibernate, FastAPI, REST APIs, gRPC, Protocol Buffers" /></p>
 
 ---
 
 **Messaging & Caching**
 
-<img src="https://skillicons.dev/icons?i=kafka,rabbitmq,redis" alt="Kafka, RabbitMQ, Redis" />
+<p align="center"><img src="assets/skills/messaging-caching.svg" alt="Apache Kafka, RabbitMQ, Redis" /></p>
 
-**Databases**
+**Databases & Vector Search**
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,cassandra" alt="PostgreSQL, MongoDB, MySQL, Cassandra" /> <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
+<p align="center"><img src="assets/skills/databases-vector-search.svg" alt="PostgreSQL, MongoDB, MySQL, Cassandra, Neo4j, pgvector" /></p>
 
-**AI & Agentic**
+**AI & Agentic Systems**
 
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=graphviz&logoColor=white" alt="LangGraph" />
+<p align="center"><img src="assets/skills/ai-agentic.svg" alt="Spring AI, LangChain, LangGraph, Ollama, Groq, RAG, Apache Tika" /></p>
 
-**Cloud & DevOps**
+**Cloud, Infrastructure & DevOps**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,git,github" alt="Docker, Git, GitHub" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Helm-0f3a78?style=flat-square&logo=helm&logoColor=white" alt="Helm" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white" alt="AWS S3" />
-</p>
+<p align="center"><img src="assets/skills/cloud-infrastructure-devops.svg" alt="AWS S3, Docker, Docker Compose, Kubernetes, Helm, NGINX, Git, GitHub, Prometheus, Grafana" /></p>
+
+**Build, Testing & Developer Tools**
+
+<p align="center"><img src="assets/skills/build-testing-developer-tools.svg" alt="Maven, JUnit, Mockito, Swagger/OpenAPI, Flyway" /></p>
+
+**Frontend**
+
+<p align="center"><img src="assets/skills/frontend.svg" alt="React, Astro, Tailwind CSS" /></p>
 
 ---
 
