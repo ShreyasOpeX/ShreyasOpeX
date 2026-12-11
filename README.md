@@ -8,7 +8,7 @@
   <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/ShreyasOpeX"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://leetcode.com/u/Phoenix1808/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ShreyasOpeX&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=ShreyasOpeX&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS&base=1000" alt="Profile views" />
 </p>
 
 ### `$ whoami`
@@ -83,6 +83,7 @@ $ cat about.txt
 
 | Project | Description | Stack |
 |---|---|---|
+| **[Sahaaya](https://github.com/ShreyasOpeX/Sahaaya)** | Distributed omnichannel inventory reservation and checkout platform engineered for high-concurrency workloads, featuring atomic stock reservations, idempotent checkout, Saga-based payment orchestration, optimized multi-location fulfillment, and replica failover. Validated with 5,000 concurrent checkout requests with zero invariant violations. | Java 21, Spring Boot, PostgreSQL, Spring Data JPA, Spring JDBC, NGINX, Docker |
 | **[TradeSentry](https://github.com/ShreyasOpeX/distributed-aml-platform)** | Distributed event-driven AML transaction monitoring platform — Kafka-based screening, risk scoring, and audit logging; includes Spring AI components, gRPC services and LangGraph-backed knowledge pipelines | Kafka, Spring Boot, Spring AI, gRPC, LangGraph |
 | **[MediSureAI](https://github.com/ShreyasOpeX/MediSureAI)** | Self-reflective agentic RAG platform for healthcare & insurance with multi-path reasoning, self-critique, and citation-backed synthesis — React frontend with Spring Boot backend, SpringAI integrations and an SRLM/RAG retrieval stack | React, Spring Boot, Spring AI, SRLM/RAG |
 | **[HelpLens](https://github.com/ShreyasOpeX/HelpCrisis)** | AI-powered crisis response platform for real-time shelter/hospital/route data with a natural-language assistant | Spring Boot, PostgreSQL |
