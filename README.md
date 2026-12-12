@@ -39,37 +39,37 @@ $ cat about.txt
 
 **Languages**
 
-<p align="center"><img src="assets/skills/languages-loop.svg" alt="Java, C, Python, JavaScript, TypeScript, SQL" /></p>
+<p align="center"><img src="assets/skills/languages-loop.svg" width="840" alt="Java, C, Python, JavaScript, TypeScript, SQL" /></p>
 
 **Backend & APIs**
 
-<p align="center"><img src="assets/skills/backend-apis-loop.svg" alt="Spring Boot, Spring Cloud, Spring Security, Spring Data JPA, Spring JDBC, Hibernate, FastAPI, REST APIs, gRPC, Protocol Buffers" /></p>
+<p align="center"><img src="assets/skills/backend-apis-loop.svg" width="840" alt="Spring Boot, Spring Cloud, Spring Security, Spring Data JPA, Spring JDBC, Hibernate, FastAPI, REST APIs, gRPC, Protocol Buffers, Spring Boot Actuator" /></p>
 
 ---
 
 **Messaging & Caching**
 
-<p align="center"><img src="assets/skills/messaging-caching-loop.svg" alt="Apache Kafka, RabbitMQ, Redis" /></p>
+<p align="center"><img src="assets/skills/messaging-caching-loop.svg" width="840" alt="Apache Kafka, RabbitMQ, Redis, Kafka UI" /></p>
 
 **Databases & Vector Search**
 
-<p align="center"><img src="assets/skills/databases-vector-search-loop.svg" alt="PostgreSQL, MongoDB, MySQL, Cassandra, Neo4j, pgvector" /></p>
+<p align="center"><img src="assets/skills/databases-vector-search-loop.svg" width="840" alt="PostgreSQL, MongoDB, MySQL, Cassandra, Neo4j, pgvector" /></p>
 
 **AI & Agentic Systems**
 
-<p align="center"><img src="assets/skills/ai-agentic-loop.svg" alt="Spring AI, LangChain, LangGraph, Ollama, Groq, RAG, Apache Tika" /></p>
+<p align="center"><img src="assets/skills/ai-agentic-loop.svg" width="840" alt="Spring AI, LangChain, LangGraph, Ollama, Groq, RAG, Apache Tika" /></p>
 
 **Cloud, Infrastructure & DevOps**
 
-<p align="center"><img src="assets/skills/cloud-infrastructure-devops-loop.svg" alt="AWS S3, Docker, Docker Compose, Kubernetes, Helm, NGINX, Git, GitHub, Prometheus, Grafana" /></p>
+<p align="center"><img src="assets/skills/cloud-infrastructure-devops-loop.svg" width="840" alt="AWS S3, Docker, Docker Compose, Kubernetes, Helm, NGINX, Git, GitHub, Prometheus, Grafana" /></p>
 
 **Build, Testing & Developer Tools**
 
-<p align="center"><img src="assets/skills/build-testing-developer-tools-loop.svg" alt="Maven, JUnit, Mockito, Swagger/OpenAPI, Flyway" /></p>
+<p align="center"><img src="assets/skills/build-testing-developer-tools-loop.svg" width="840" alt="Maven, JUnit, Mockito, Swagger/OpenAPI, Flyway, Testcontainers" /></p>
 
 **Frontend**
 
-<p align="center"><img src="assets/skills/frontend-loop.svg" alt="React, Astro, Tailwind CSS" /></p>
+<p align="center"><img src="assets/skills/frontend-loop.svg" width="840" alt="React, Astro, Tailwind CSS" /></p>
 
 ---
 
